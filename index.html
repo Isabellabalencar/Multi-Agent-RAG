@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Agent RAG</title>
+  <meta name="description" content="Chat com vários agentes de IA que analisam, debatem e recomendam.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Multi-Agent RAG</h1>
+      <div class="key">
+        <label for="api-key" class="sr-only">Chave da API OpenAI</label>
+        <input id="api-key" type="password" autocomplete="off" spellcheck="false"
+               placeholder="Chave da API OpenAI (sk-...)"
+               title="Fica só na memória deste separador e é enviada diretamente para a OpenAI.">
+      </div>
+    </header>
+
+    <main id="messages" class="messages" aria-live="polite">
+      <div class="msg bot">
+        <div class="bubble prose">
+          <p>Olá! Faça uma pergunta de decisão e os agentes financeiro, jurídico, estratégico e de tecnologia analisam, debatem e dão uma recomendação.</p>
+          <p class="sample-wrap"><button type="button" class="sample" id="sample">A empresa deve lançar o novo produto de inteligência artificial no mercado europeu?</button></p>
+        </div>
+      </div>
+    </main>
+
+    <form id="form" class="composer" autocomplete="off">
+      <label for="question" class="sr-only">Pergunta</label>
+      <textarea id="question" rows="1" placeholder="Escreva a sua pergunta…" required></textarea>
+      <button id="send" class="send" type="submit" aria-label="Enviar">Enviar</button>
+    </form>
+  </div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

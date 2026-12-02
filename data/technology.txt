@@ -1,0 +1,7 @@
+O alojamento cloud custa 200 euros por mês.
+
+O produto necessita de autenticação e controlo de acessos.
+
+A infraestrutura necessita de dois meses de preparação.
+
+Os testes de segurança ainda não foram realizados.
